@@ -1,12 +1,12 @@
 import { expect, it } from 'vitest';
 
-interface User {
-  id: number;
-  firstName: string;
-  lastName: string;
-  role: 'admin' | 'user' | 'super-admin';
-  posts: Array<Post>;
-}
+// interface User {
+//   id: number;
+//   firstName: string;
+//   lastName: string;
+//   role: 'admin' | 'user' | 'super-admin';
+//   posts: Array<Post>;
+// }
 
 interface Post {
   id: number;
