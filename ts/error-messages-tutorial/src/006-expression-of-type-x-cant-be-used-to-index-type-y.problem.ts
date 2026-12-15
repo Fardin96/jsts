@@ -1,4 +1,8 @@
-const productPrices = {
+type ProductPrices = {
+  [porductName: string]: number;
+};
+
+const productPrices: ProductPrices = {
   Apple: 1.2,
   Banana: 0.5,
   Orange: 0.8,

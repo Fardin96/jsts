@@ -1,11 +1,13 @@
 const somethingDangerous = () => {
   if (Math.random() > 0.5) {
-    throw new Error("Oh dear!");
+    throw new Error('Oh dear!');
   }
 };
 
 try {
   somethingDangerous();
 } catch (error) {
-  console.log(error.message);
+  if (error instanceof Error) {
+    console.log(error.message);
+  }
 }
